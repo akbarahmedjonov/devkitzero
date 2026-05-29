@@ -1,0 +1,176 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 5.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 5.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+}
+
+::selection {
+  background: hsl(var(--primary) / 0.15);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 3px;
+}
+
+.markdown-preview h1 {
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+  color: #f9fafb !important;
+  margin: 1rem 0 0.5rem !important;
+  border-bottom: 1px solid #374151;
+  padding-bottom: 0.25rem;
+}
+.markdown-preview h2 {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  color: #f3f4f6 !important;
+  margin: 0.875rem 0 0.5rem !important;
+}
+.markdown-preview h3 {
+  font-size: 1.25rem !important;
+  font-weight: 600 !important;
+  color: #e5e7eb !important;
+  margin: 0.75rem 0 0.5rem !important;
+}
+.markdown-preview p {
+  margin-bottom: 0.75rem !important;
+  color: #d1d5db !important;
+}
+.markdown-preview strong {
+  color: #f9fafb !important;
+  font-weight: 700 !important;
+}
+.markdown-preview em {
+  font-style: italic !important;
+  color: #e5e7eb !important;
+}
+.markdown-preview a {
+  color: #60a5fa !important;
+  text-decoration: underline !important;
+}
+.markdown-preview ul {
+  list-style-type: disc !important;
+  padding-left: 1.5rem !important;
+  margin-bottom: 0.75rem !important;
+  color: #d1d5db !important;
+}
+.markdown-preview ol {
+  list-style-type: decimal !important;
+  padding-left: 1.5rem !important;
+  margin-bottom: 0.75rem !important;
+  color: #d1d5db !important;
+}
+.markdown-preview li {
+  margin-bottom: 0.25rem !important;
+}
+.markdown-preview code {
+  background: #374151 !important;
+  color: #fbbf24 !important;
+  padding: 2px 6px !important;
+  border-radius: 4px !important;
+  font-family: monospace !important;
+  font-size: 0.875rem !important;
+}
+.markdown-preview pre {
+  background: #1f2937 !important;
+  padding: 1rem !important;
+  border-radius: 8px !important;
+  overflow-x: auto !important;
+  margin-bottom: 1rem !important;
+}
+.markdown-preview pre code {
+  background: transparent !important;
+  padding: 0 !important;
+  color: #e5e7eb !important;
+}
+.markdown-preview blockquote {
+  border-left: 4px solid #4b5563 !important;
+  padding-left: 1rem !important;
+  color: #9ca3af !important;
+  margin: 1rem 0 !important;
+  font-style: italic;
+}
+.markdown-preview hr {
+  border: none !important;
+  border-top: 1px solid #374151 !important;
+  margin: 1.5rem 0 !important;
+}
+.markdown-preview table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+.markdown-preview th {
+  background: #374151;
+  color: #f9fafb;
+  padding: 0.5rem 1rem;
+  text-align: left;
+  border: 1px solid #4b5563;
+}
+.markdown-preview td {
+  padding: 0.5rem 1rem;
+  border: 1px solid #4b5563;
+  color: #d1d5db;
+}
